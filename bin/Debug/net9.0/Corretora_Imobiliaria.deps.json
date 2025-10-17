@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Corretora_Imobiliaria/1.0.0": {
+        "runtime": {
+          "Corretora_Imobiliaria.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Corretora_Imobiliaria/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

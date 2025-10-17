@@ -1,0 +1,14 @@
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\bin\Debug\net9.0\Corretora_Imobiliaria.exe
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\bin\Debug\net9.0\Corretora_Imobiliaria.deps.json
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\bin\Debug\net9.0\Corretora_Imobiliaria.runtimeconfig.json
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\bin\Debug\net9.0\Corretora_Imobiliaria.dll
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\bin\Debug\net9.0\Corretora_Imobiliaria.pdb
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.AssemblyInfoInputs.cache
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.AssemblyInfo.cs
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.csproj.CoreCompileInputs.cache
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.dll
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\refint\Corretora_Imobiliaria.dll
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.pdb
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\Corretora_Imobiliaria.genruntimeconfig.cache
+C:\Users\Kali\RiderProjects\Corretora_Imobiliaria\obj\Debug\net9.0\ref\Corretora_Imobiliaria.dll
